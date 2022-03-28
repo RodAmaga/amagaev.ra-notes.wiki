@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.meme-arsenal.com%2Fcreate%2Fchose%3Ftag%3D%25D0%25BA%25D1%2580%25D1%2583%25D1%2582%25D0%25BE%25D0%25B9%2520%25D0%25BA%25D0%25BE%25D1%2582&psig=AOvVaw3xQl7WeHd6CpcnBV9pf5X5&ust=1648571439449000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPiqpaud6fYCFQAAAAAdAAAAABAD)
